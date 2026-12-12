@@ -6,6 +6,8 @@
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/-Erick_Godoy-0A66C2?logo=linkedin-white&logoColor=fff)](#)
 [![Gmail](https://img.shields.io/badge/Erick_Godoy-D14836?logo=gmail&logoColor=white)](mailto:erickgodoy725@gmail.com)
 
+
+<!--
 ## My Skills Include
 
 <table>
@@ -44,5 +46,5 @@
     </td>
   </tr>
 </table>
-
+-->
 
